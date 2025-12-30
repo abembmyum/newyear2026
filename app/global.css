@@ -1,0 +1,58 @@
+/* globals.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cinzel', serif;
+  color: gold;
+  background: black;
+  overflow: hidden;
+}
+
+/* Gold Glow */
+.text-gold {
+  color: #ffd700;
+  text-shadow: 0 0 10px #ffdf50, 0 0 20px #e6c000;
+}
+
+.gold-glow {
+  filter: drop-shadow(0 0 12px gold);
+}
+
+/* Fade In */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 2s ease forwards;
+}
+
+/* Button Glow */
+.glow-btn {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 12px 36px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  animation: buttonPulse 2s infinite;
+}
+
+@keyframes buttonPulse {
+  0% { box-shadow: 0 0 10px gold; }
+  50% { box-shadow: 0 0 25px gold; }
+  100% { box-shadow: 0 0 10px gold; }
+}
+
+@keyframes neonPulse {
+  0% { text-shadow: 0 0 15px gold; }
+  50% { text-shadow: 0 0 40px #ffdf33; }
+  100% { text-shadow: 0 0 15px gold; }
+}
